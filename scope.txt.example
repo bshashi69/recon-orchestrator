@@ -1,0 +1,6 @@
+# Scope file — one in-scope domain/IP per line.
+# A target is allowed if it matches a line exactly OR is a subdomain of a line.
+# Lines starting with # are comments. Anything not matched is SKIPPED.
+example.com
+api.example.com
+192.168.0.122

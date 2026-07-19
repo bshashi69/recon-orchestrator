@@ -1,0 +1,23 @@
+# Recon run output — never commit scan results
+recon_*/
+*.err
+
+# Local secrets — keys live in ~/.config/recon/keys.env, never in the repo
+keys.env
+*.env
+!keys.env.example
+
+# Local scope files (may contain client/engagement info)
+scope.txt
+!scope.txt.example
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
